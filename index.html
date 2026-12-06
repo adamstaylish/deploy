@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d14">
+<title>RP GRAND — SPINOX</title>
+<style>
+:root{--bg:#080d14;--panel:#101925;--panel2:#142231;--line:#26394a;--text:#edf5fb;--muted:#9aabba;--cyan:#39d7cf;--blue:#428cff;--green:#76f0b1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#12374a 0,transparent 42%),linear-gradient(180deg,#080d14,#0b111a 55%,#080d14);color:var(--text);font:15px/1.6 Inter,system-ui,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080d14eF;border-bottom:1px solid #243443;backdrop-filter:blur(16px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:2px;font-size:19px}.brand b{color:var(--cyan)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 19px;border-radius:10px;background:linear-gradient(100deg,#35d6cb,#3d91ff);color:#061018;font-weight:900;letter-spacing:.5px;box-shadow:0 8px 28px #2abeb533;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn.small{padding:9px 14px;font-size:12px}
+.hero{padding:86px 0 65px;text-align:center}.eyebrow{display:inline-block;border:1px solid #2c6772;color:var(--cyan);border-radius:99px;padding:6px 13px;font-size:11px;font-weight:800;letter-spacing:2px;background:#0c252c}.hero h1{font-size:clamp(42px,8vw,82px);line-height:1.02;margin:22px 0 14px;letter-spacing:-3px}.hero h1 span{color:var(--cyan)}.hero p{max-width:620px;margin:0 auto 28px;color:var(--muted);font-size:16px}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.ghost{border:1px solid #334858;background:#111d29;color:var(--text);box-shadow:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px auto 0;max-width:680px}.stat{padding:14px;border:1px solid var(--line);border-radius:12px;background:#101a26a8}.stat strong{display:block;font-size:19px;color:var(--green)}.stat small{color:var(--muted);font-size:11px;letter-spacing:1px}
+section{padding:44px 0}.section-head{text-align:center;margin-bottom:24px}.kicker{color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:2px}.section-head h2{font-size:30px;margin:6px 0}.section-head p{color:var(--muted);margin:0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{background:linear-gradient(150deg,#142231,#0e1721);border:1px solid var(--line);border-radius:16px;overflow:hidden}.feature summary{cursor:pointer;list-style:none;padding:20px;display:flex;align-items:center;gap:14px}.feature summary::-webkit-details-marker{display:none}.symbol{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;background:#12343b;color:var(--cyan);font-size:21px}.feature h3{margin:0;font-size:17px}.feature summary p{margin:2px 0 0;color:var(--muted);font-size:12px}.chev{margin-left:auto;color:var(--cyan);font-size:20px;transition:.2s}details[open] .chev{transform:rotate(180deg)}.items{padding:0 20px 19px;border-top:1px solid #243647}.item{padding:12px 0;border-bottom:1px solid #20303e}.item:last-child{border:0}.item strong{font-size:13px;letter-spacing:.4px}.item p{font-size:12px;color:var(--muted);margin:3px 0 0}
+.note{margin:20px 0;padding:14px 16px;border:1px solid #64552b;background:#211c12;color:#e8d7a4;border-radius:12px;font-size:12px}
+.extra{display:grid;grid-template-columns:1fr 1fr;gap:14px}.extra article{padding:20px;border:1px solid var(--line);border-radius:15px;background:#101925}.extra h3{margin:0 0 5px}.extra p{margin:0;color:var(--muted);font-size:13px}
+.download{padding:40px 25px;text-align:center;border:1px solid #287d7c;border-radius:20px;background:radial-gradient(ellipse at top,#16424b,#101925 70%)}.download h2{font-size:29px;margin:0 0 6px}.download p{color:var(--muted);margin:0 0 20px}
+footer{border-top:1px solid #243443;padding:24px 0;color:#8093a4;font-size:12px;text-align:center;margin-top:45px}
+@media(max-width:760px){.navlinks{display:none}.features{grid-template-columns:1fr}.hero{padding:65px 0 45px}.extra{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:10px}.stat strong{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">SPIN<span style="color:var(--cyan)">OX</span> <b>/ RP GRAND</b></a><nav class="navlinks"><a href="#features">FEATURES</a><a href="#account">ACCOUNT</a><a href="#download">DOWNLOAD</a></nav><a class="btn small" href="https://www.mediafire.com/file/rgxhzgycuiu9nwd/RP+Grand_110.apk/file" target="_blank" rel="noopener">↓ DOWNLOAD APK</a></div></header>
+<main>
+<div class="wrap hero"><div class="eyebrow">GAME TOOL • RP GRAND</div><h1>TAKE CONTROL.<br><span>PLAY YOUR WAY.</span></h1><p>A feature overview for RP Grand, with player visuals, aim assistance options, vehicle controls and quick map travel.</p><div class="hero-actions"><a class="btn" href="https://www.mediafire.com/file/rgxhzgycuiu9nwd/RP+Grand_110.apk/file" target="_blank" rel="noopener">↓ DOWNLOAD NOW</a><a class="btn ghost" href="#features">EXPLORE FEATURES</a></div><div class="stats"><div class="stat"><strong>ESP</strong><small>PLAYER INFO</small></div><div class="stat"><strong>AIM</strong><small>TARGET OPTIONS</small></div><div class="stat"><strong>VEHICLE</strong><small>CONTROL & GPS</small></div></div></div>
+<section id="features"><div class="wrap"><div class="section-head"><div class="kicker">FEATURE OVERVIEW</div><h2>Explore the menu</h2><p>Select a section to see a short explanation of each option.</p></div>
+<div class="features">
+<details class="feature" open><summary><div class="symbol">◎</div><div><h3>ESP</h3><p>Player information and on-screen indicators</p></div><span class="chev">⌄</span></summary><div class="items">
+<div class="item"><strong>ESP LINE</strong><p>Draws a line from the top area of the screen toward a player's position.</p></div>
+<div class="item"><strong>ESP BOX</strong><p>Draws a box around the player's on-screen position.</p></div>
+<div class="item"><strong>ESP HEALTH</strong><p>Displays the player's health information.</p></div>
+<div class="item"><strong>ESP STATE</strong><p>Shows state details such as being in a car, in water or holding a weapon.</p></div>
+<div class="item"><strong>ESP DISTANCE</strong><p>Displays the distance between you and the player.</p></div>
+<div class="item"><strong>ESP NAME & SKELETON</strong><p>Shows the player's name and a skeletal outline.</p></div>
+</div></details>
+<details class="feature"><summary><div class="symbol">⌖</div><div><h3>AIMBOT</h3><p>Aim target and activation conditions</p></div><span class="chev">⌄</span></summary><div class="items">
+<div class="item"><strong>AIM TARGET — HEAD / BODY</strong><p>Chooses the target area. The project also includes Hand and Legs options.</p></div>
+<div class="item"><strong>AIM FOV</strong><p>Limits target selection to a circular area around the screen centre.</p></div>
+<div class="item"><strong>AIM FIRE</strong><p>Enables the fire-related aim condition.</p></div>
+<div class="item"><strong>AIM SCOP</strong><p>Enables the scope-related aim condition.</p></div>
+<div class="item"><strong>AIM VISIBLE</strong><p>Restricts targeting to players with a clear line of sight.</p></div>
+<div class="item"><strong>AUTO AIM / AUTO FIRE</strong><p>Additional automatic aiming and firing options present in the project.</p></div>
+</div></details>
+<details class="feature"><summary><div class="symbol">▣</div><div><h3>VEHICLE</h3><p>Vehicle movement, bringing and map travel</p></div><span class="chev">⌄</span></summary><div class="items">
+<div class="item"><strong>TELEPORT TO GPS</strong><p>Moves your current vehicle to the map marker / GPS destination.</p></div>
+<div class="item"><strong>BRING VEHICLES</strong><p>Brings unoccupied vehicles in front of your character. Choose a quantity from 1 to 10.</p></div>
+<div class="item"><strong>TELEPORT TO PLAYER</strong><p>Opens a player list and moves the vehicle to the selected player's location.</p></div>
+<div class="item"><strong>VEHICLE CONTROL</strong><p>Adjusts vehicle movement direction, vertical movement mode and speed.</p></div>
+<div class="item"><strong>TELEPORT LOCATIONS</strong><p>Quick destinations include Prison, Police HQ, Nightclub, Church, Vipers Gang, Liberty Gang, Inferno Gang, FBI and Gas Station.</p></div>
+</div></details>
+</div>
+<div class="note"><strong>FOV specification:</strong> The supplied project currently defines the aim FOV slider from 30 to 500 px. A value of 550° is not present in the inspected source, so it is not advertised as a confirmed in-app setting.</div>
+</div></section>
+<section id="account"><div class="wrap"><div class="section-head"><div class="kicker">ACCOUNT CONTROL</div><h2>LOG OUT ACCOUNT</h2><p>Clear the game's saved automatic-login information.</p></div><div class="extra"><article><h3>Clear saved login</h3><p>The project calls the game's <code>deleteAccountInfo</code> function to clear saved account data.</p></article><article><h3>Sign in with another account</h3><p>After clearing the saved login, close and reopen the game, then enter the credentials for the account you want to use.</p></article></div></div></section>
+<section id="download"><div class="wrap"><div class="download"><div class="kicker">RP GRAND • ANDROID</div><h2>Ready to download?</h2><p>Open the APK download page on MediaFire.</p><a class="btn" href="https://www.mediafire.com/file/rgxhzgycuiu9nwd/RP+Grand_110.apk/file" target="_blank" rel="noopener">↓ DOWNLOAD RP GRAND APK</a></div></div></section>
+</main><footer><div class="wrap">SPINOX • RP GRAND FEATURE PAGE</div></footer>
+</body></html>
