@@ -1,0 +1,18 @@
+{
+  "status": true,
+  "app_enabled": true,
+  "force_update": false,
+  "maintenance": false,
+  "maintenance_info": "",
+  "version": "1.0",
+  "update_url": "",
+  "changelog": "",
+  "notice_title": "",
+  "notice": "",
+  "expires_at": "2030-01-01",
+  "expiry": "2030-01-01",
+  "data": {
+    "status": true,
+    "app_enabled": true
+  }
+}
